@@ -93,7 +93,7 @@
     "eslint": "10.16.0",
     "eslint-config-fbjs-opensource": "3.0.0",
     "eslint-plugin-jsx-a11y": "6.10.2",
-    "globby": "16.2.4",
+    "globby": "17.0.0",
     "hock": "1.4.1",
     "lodash.isequal": "4.5.0",
     "lodash.isequalwith": "4.4.0",
